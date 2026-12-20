@@ -4,7 +4,7 @@ Rumo a **Forward Deployed Engineer / AI-first** roles: building with LLMs, shipp
 
 ## 🚀 What I'm building
 
-- **[Aegis Support](https://github.com/akamitatrush/aegis-support)** — Python support agent with RAG: answers from a Markdown knowledge base, always citing sources. Free local mode, optional OpenAI-compatible LLM, CLI and HTTP API.
+- **[Enochiel Agent](https://github.com/akamitatrush/enochiel-agent)** — Python support agent with RAG: answers from a Markdown knowledge base, always citing sources. Free local mode, optional OpenAI-compatible LLM, CLI and HTTP API.
 - **[Enoch Oracle](https://github.com/akamitatrush/enoch-oracle)** — free, deterministic Python engine for self-knowledge: Western/Vedic/Egyptian astrology, numerology, Human Design, BaZi, I Ching, Tarot, Runes and more — 25 plug-in systems, no paid APIs.
 
 ## 🏢 LogNullSec
